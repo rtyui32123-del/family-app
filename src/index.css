@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Gowun Dodum', 'Gowun Batang', serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  overscroll-behavior-y: none;
+}
+
+.display-font {
+  font-family: 'Nanum Myeongjo', serif;
+}
+
+.paper-card {
+  background: rgba(255, 252, 247, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(180, 100, 80, 0.08), 0 1px 3px rgba(180, 100, 80, 0.04);
+  border: 1px solid rgba(210, 180, 160, 0.25);
+  transition: all 0.3s;
+}
+
+.paper-card:hover {
+  box-shadow: 0 8px 28px rgba(180, 100, 80, 0.12);
+}
+
+.ornament::before, .ornament::after {
+  content: '❦';
+  color: #c9a89a;
+  margin: 0 0.6rem;
+  font-size: 0.85em;
+  opacity: 0.7;
+}
+
+.grain {
+  background-image: radial-gradient(circle at 1px 1px, rgba(180,100,80,0.04) 1px, transparent 0);
+  background-size: 8px 8px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fadeUp 0.5s ease-out forwards;
+}
+
+.input-style {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: rgba(255, 252, 247, 0.6);
+  border: 1px solid #d6c5b5;
+  border-radius: 0.75rem;
+  outline: none;
+  transition: all 0.2s;
+  font-family: inherit;
+  color: #44403c;
+  font-size: 1rem;
+}
+
+.input-style:focus {
+  border-color: #9a8478;
+  box-shadow: 0 0 0 3px rgba(154, 132, 120, 0.15);
+}
